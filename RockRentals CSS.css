@@ -1,0 +1,282 @@
+/* Global Styles*/
+body {
+  font-family:'verdana', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #fff5fb;
+  color: #333;
+}
+
+/* Header & Footer*/
+header {
+  background: #e89ac1;
+  color:  #a01764;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header p {
+  margin: 5px 0 0;
+}
+
+header h1,.section h2 , .apartment-details h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+.logo {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 90px;          
+  height: 90px;         
+  border-radius: 50%;
+  border: 3px solid #a01764;
+  background-color: white;
+  object-fit: cover;
+  box-sizing: border-box;
+}
+
+footer {
+  background: #a01764;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* Navigation*/
+nav {
+  display: flex;
+  justify-content: center;
+  background: #a01764;
+}
+
+nav a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  display: block;
+}
+
+nav a:hover {
+  background: #85014f; 
+}
+
+
+
+/* Sections */
+.section {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+h2 {
+  color: #a01764;
+  margin-bottom: 15px;
+}
+
+/* Apartments Grid */
+.apartments {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.apartment-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  text-decoration: none;
+  color: inherit;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.apartment-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.apartment-card .details {
+  padding: 10px;
+  color: #a01764;
+  margin-bottom: 8px;
+  text-decoration: none;
+}
+
+.apartment-card .details p {
+  color: #e89ac1;
+}
+
+.apartment-card:hover {
+  transform: scale(1.02);
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin: auto;
+  text-align: left;
+}
+
+label {
+  font-weight: bold;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+}
+
+button {
+  background: #a01764;
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+button:hover {
+  background:#85014f;
+}
+
+/* Error Page */
+.section a {
+  color: #00509e;
+  text-decoration: none;
+}
+
+/* Host Section */
+.host-container {
+  background-color: #e89ac1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  text-align: left;
+  padding: 30px;
+}
+
+.host-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff5fb;
+}
+
+.host-text {
+  max-width: 600px;
+}
+
+.host-text ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.host-text li {
+  margin: 8px 0;
+}
+
+/* Apartment Detail Page */
+.apartment-details {
+  margin: 30px auto;
+  max-width: 800px;
+  text-align: center;
+}
+
+.apartment-details img {
+  width: 100%;
+  max-width: 700px;  
+  height: 300px;
+  object-fit: cover;  
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.book-button {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 10px;
+  background-color: #ff5a5f;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  border-color: black;
+}
+
+.book-button:hover {
+  background-color: #e04e52;
+}
+
+/* JavaScript animations */
+html {
+  scroll-behavior: smooth;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* For phone screens */
+@media (max-width: 600px) {
+
+  .logo {
+    position: relative;
+    display: block;
+    margin: 0 auto 10px; /* centers and adds space below */
+    top: auto;
+    right: auto;
+  }
+
+  header h1 {
+    text-align: center;
+  }
+
+  header p {
+    text-align: center;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  nav a {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .section {
+    padding: 20px;
+  }
+}

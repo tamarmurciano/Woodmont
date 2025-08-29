@@ -1,0 +1,13 @@
+{
+  "name": "rockrentals-gib",
+  "version": "1.0.0",
+  "description": "Rock Rentals Gib - Elegant Holiday Apartments in Gibraltar",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  }
+}
